@@ -20,7 +20,7 @@ Next up: v2 of both, rebuilt on current agent-native frameworks and running real
 ## What I work with
 
 - **Leadership:** technical direction, onboarding, architecture decisions, working across time zones
-- **AI-assisted engineering:** Claude Code, Codex, MCP tooling, agent instructions and task specifications
+- **AI-assisted engineering:** Claude Code, Codex, DeepSeek, MCP tooling, agent instructions and task specifications
 - **Cloud and delivery:** Azure (App Service, SQL, Key Vault, Functions, Service Bus, Monitor), Azure DevOps pipelines, CI/CD
 - **Application development:** C#, .NET, ASP.NET, EF Core, SQL Server, Angular, TypeScript, Blazor
 - **Integration and security:** REST APIs, event-driven messaging, OAuth 2.0, Microsoft Entra ID, encryption at rest
