@@ -25,4 +25,4 @@ Next up: v2 of both, rebuilt on current agent-native frameworks and running real
 
 ## Contact
 
-[LinkedIn](https://linkedin.com/in/jggcabana)
+- [linkedin.com/in/jggcabana](linkedin.com/in/jggcabana)
